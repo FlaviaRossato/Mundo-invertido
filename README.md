@@ -1,4 +1,6 @@
-🌍 Mundo Invertido
+# 🌍 Mundo Invertido
+
+
 Bem-vindo ao projeto Mundo Invertido, uma experiência interativa inspirada no universo de Stranger Things. Este site foi desenvolvido como parte de um bootcamp de front-end, com foco em HTML, CSS e manipulação de imagens e SVGs.
 
 📸 Preview
@@ -45,6 +47,7 @@ Mundo-invertido/
 📦 Como rodar o projeto
 Clone o repositório:
 </pre>
+
 bash
 git clone https://github.com/FlaviaRossato/Mundo-invertido.git
 Abra o arquivo index.html no navegador.
@@ -62,5 +65,5 @@ Estilização com CSS
 
 Uso de imagens e SVGs em interfaces
 
-📬 Contato
+
 Feito com 💜 por Flavia Rossato Se quiser trocar ideias ou dar sugestões, fique à vontade para abrir uma issue ou mandar uma mensagem!

@@ -26,7 +26,7 @@ SVG
 VS Code
 
 Git & GitHub
-
+<pre>
 📁 Estrutura de Pastas
 Código
 Mundo-invertido/
@@ -44,7 +44,7 @@ Mundo-invertido/
 │       └── inverted-world.svg
 📦 Como rodar o projeto
 Clone o repositório:
-
+</pre>
 bash
 git clone https://github.com/FlaviaRossato/Mundo-invertido.git
 Abra o arquivo index.html no navegador.
